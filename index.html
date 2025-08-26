@@ -20,7 +20,7 @@
 
       .subject-container {
         width: 90%;
-        max-width: 600px; /* Increased width slightly */
+        max-width: 600px;
         background: #ffffff;
         padding: 25px 30px;
         border-radius: 15px;
@@ -55,6 +55,7 @@
         justify-content: space-between;
         align-items: center;
         box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+        font-family: "Hind Siliguri", sans-serif;
       }
 
       .dropdown-btn:hover {
@@ -62,7 +63,7 @@
       }
 
       .dropdown-btn:active {
-        transform: scale(0.99); /* Slight press effect */
+        transform: scale(0.99);
       }
 
       /* Arrow Icon using a pseudo-element */
@@ -70,7 +71,7 @@
         content: "▶";
         font-size: 12px;
         transform: rotate(0deg);
-        transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55); /* Bouncy effect */
+        transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
       }
 
       /* Rotate arrow when dropdown is active/open */
@@ -81,20 +82,16 @@
       /* --- Dropdown Content & Animation --- */
       .dropdown-content {
         background-color: #f9f9f9;
-        /* Hide content by default */
         max-height: 0;
         overflow: hidden;
         margin-top: 5px;
         border-radius: 10px;
         box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.05);
-        /* Smooth transition for the slide-down effect */
-        transition: max-height 0.8s ease-in-out; /* Slightly slower for longer lists */
+        transition: max-height 0.8s ease-in-out;
       }
 
       /* Class added by JavaScript to show the content */
       .dropdown-content.show {
-        /* Increased max-height to accommodate 60+ topics.
-       This value should be larger than the height of your longest topic list. */
         max-height: 2000px;
       }
 
@@ -106,6 +103,7 @@
         display: block;
         transition: background-color 0.2s ease, padding-left 0.2s ease;
         border-bottom: 1px solid #e0e0e0;
+        font-family: "Hind Siliguri", sans-serif;
       }
 
       .dropdown-content a:last-child {
@@ -122,22 +120,21 @@
   <body>
     <div class="subject-container" id="subject-menu">
       <h1>ফিজিক্স ১ম পত্র</h1>
-      <!-- The dropdown menu will be dynamically generated here -->
     </div>
 
     <script>
       const chaptersData = [
         {
           id: "ch1",
-          title: "অধ্যায়-১: ভৌত জগৎ ও পরিমাপ",
+          title: "অধ্যায়-১: ভৌত জগৎ ও পরিমাপ",
           topics: [
             {
               title:
-                "১.১ - ভৌত জগতের প্রকৃতি, পদার্থ বিজ্ঞানের পরিসর ও বিষ্ময়কর আবিষ্কার",
+                "১.১ - ভৌত জগতের প্রকৃতি, পদার্থ বিজ্ঞানের পরিসর ও বিষ্ময়কর আবিষ্কার",
               url: "https://medicalprostuti.github.io/p1/",
             },
             {
-              title: "১.২ - পদার্থবিজ্ঞানের কতিপয় বিষয়",
+              title: "১.২ - পদার্থবিজ্ঞানের কতিপয় বিষয়",
               url: "https://medicalprostuti.github.io/p2/",
             },
             {
@@ -160,14 +157,14 @@
         },
         {
           id: "ch2",
-          title: "অধ্যায়-২: ভেক্টর",
+          title: "অধ্যায়-২: ভেক্টর",
           topics: [
             {
               title: "২.১ - স্কেলার রাশি, ভেক্টর রাশি ও বিভিন্ন প্রকার ভেক্টর",
               url: "https://medicalprostuti.github.io/p7/",
             },
             {
-              title: "২.২ - ভেক্টর রাশির যোজন ও বিয়োজন",
+              title: "২.২ - ভেক্টর রাশির যোজন ও বিয়োজন",
               url: "https://medicalprostuti.github.io/p8/",
             },
             {
@@ -186,7 +183,7 @@
         },
         {
           id: "ch3",
-          title: "অধ্যায়-৩: গতিবিদ্যা",
+          title: "অধ্যায়-৩: গতিবিদ্যা",
           topics: [
             {
               title: "৩.১ - প্রসঙ্গ কাঠামো ও গতি সংক্রান্ত রাশি",
@@ -197,11 +194,11 @@
               url: "https://medicalprostuti.github.io/p13/",
             },
             {
-              title: "৩.৩ - পড়ন্ত বস্তুর সূত্র",
+              title: "৩.৩ - পড়ন্ত বস্তুর সূত্র",
               url: "https://medicalprostuti.github.io/p14/",
             },
             {
-              title: "৩.৪ - সুষম বৃত্তীয় গতি",
+              title: "৩.৪ - সুষম বৃত্তীয় গতি",
               url: "https://medicalprostuti.github.io/p15/",
             },
             {
@@ -210,10 +207,9 @@
             },
           ],
         },
-
         {
           id: "ch4",
-          title: "অধ্যায়-৪: নিউটনিয়ান বলবিদ্যা",
+          title: "অধ্যায়-৪: নিউটনিয়ান বলবিদ্যা",
           topics: [
             {
               title: "৪.১ - বল ও বলের প্রকারভেদ",
@@ -221,7 +217,7 @@
             },
             {
               title:
-                "৪.২ - নিউটনের গতিসূত্রের  ব্যবহার ও সীমাবদ্ধত, ঘাত বল ও বলের ঘাত, ভরবেগ ও ভরবেগের সংরক্ষণশীলতা",
+                "৪.২ - নিউটনের গতিসূত্রের  ব্যবহার ও সীমাবদ্ধত, ঘাত বল ও বলের ঘাত, ভরবেগ ও ভরবেগের সংরক্ষণশীলতা",
               url: "https://medicalprostuti.github.io/p18/",
             },
             {
@@ -229,7 +225,7 @@
               url: "https://medicalprostuti.github.io/p19/",
             },
             {
-              title: "৪.৪ - জড়তার ভ্রামক",
+              title: "৪.৪ - জড়তার ভ্রামক",
               url: "https://medicalprostuti.github.io/p20/",
             },
             {
@@ -247,10 +243,9 @@
             },
           ],
         },
-
         {
           id: "ch5",
-          title: "অধ্যায়-৫: কাজ, শক্তি ও ক্ষমতা",
+          title: "অধ্যায়-৫: কাজ, শক্তি ও ক্ষমতা",
           topics: [
             {
               title: "৫.১ - কাজ",
@@ -270,34 +265,31 @@
             },
           ],
         },
-
         {
           id: "ch6",
-          title: "অধ্যায়-৬: মহাকর্ষ ও অভিকর্ষ",
+          title: "অধ্যায়-৬: মহাকর্ষ ও অভিকর্ষ",
           topics: [
             {
               title: "৬.১ - গ্যালিলিও সূত্র ও কেপলার সূত্র",
               url: "https://medicalprostuti.github.io/p28/",
             },
             {
-              title: "৬.২ - অভিকর্ষীয় ত্বরণ",
+              title: "৬.২ - অভিকর্ষীয় ত্বরণ",
               url: "https://medicalprostuti.github.io/p29/",
             },
             {
-              title: "৬.৩ - মহাকর্ষীয় ক্ষেত্র ও মহাকর্ষীয় ক্ষেত্র প্রাবল্য",
+              title: "৬.৩ - মহাকর্ষীয় ক্ষেত্র ও মহাকর্ষীয় ক্ষেত্র প্রাবল্য",
               url: "https://medicalprostuti.github.io/p30/",
             },
-
             {
               title: "৬.৪ - নিউটনের মহাকর্ষ সূত্র",
               url: "https://medicalprostuti.github.io/p31/",
             },
           ],
         },
-
         {
           id: "ch7",
-          title: "অধ্যায়-৭: পদার্থের গাঠনিক ধর্ম",
+          title: "অধ্যায়-৭: পদার্থের গাঠনিক ধর্ম",
           topics: [
             {
               title: "৭.১ - আন্তঃআনবিক বল ও পদার্থের বন্ধন",
@@ -308,11 +300,11 @@
               url: "https://medicalprostuti.github.io/p33/",
             },
             {
-              title: "৭.৩ - পীড়ন, বিকৃতি ও স্থিতিস্থাপক গুণাঙ্ক",
+              title: "৭.৩ - পীড়ন, বিকৃতি ও স্থিতিস্থাপক গুণাঙ্ক",
               url: "https://medicalprostuti.github.io/p34/",
             },
             {
-              title: "৭.৪ - পয়সনের অনুপাত",
+              title: "৭.৪ - পয়সনের অনুপাত",
               url: "https://medicalprostuti.github.io/p35/",
             },
             {
@@ -329,13 +321,12 @@
             },
           ],
         },
-
         {
           id: "ch8",
-          title: "অধ্যায়-৮: পর্যাবৃত্ত গতি",
+          title: "অধ্যায়-৮: পর্যাবৃত্ত গতি",
           topics: [
             {
-              title: "৮.১ - পর্যায় বৃত্তি, পর্যায়বৃত্ত গতি ও স্পন্দন গতি",
+              title: "৮.১ - পর্যায় বৃত্তি, পর্যায়বৃত্ত গতি ও স্পন্দন গতি",
               url: "https://medicalprostuti.github.io/p39/",
             },
             {
@@ -348,16 +339,14 @@
             },
           ],
         },
-
         {
           id: "ch9",
-          title: "অধ্যায়-৯: তরঙ্গ",
+          title: "অধ্যায়-৯: তরঙ্গ",
           topics: [
             {
               title: "৯.১ - তরঙ্গ",
               url: "https://medicalprostuti.github.io/p42/",
             },
-
             {
               title: "৯.২ - অগ্রগামী তরঙ্গ",
               url: "https://medicalprostuti.github.io/p44/",
@@ -370,7 +359,6 @@
               title: "৯.৪ -অনুনাদ ও পরবেশ কম্পন",
               url: "https://medicalprostuti.github.io/p46/",
             },
-
             {
               title: "৯.৫ - শব্দ তরঙ্গের তীব্রতা",
               url: "https://medicalprostuti.github.io/p47/",
@@ -379,20 +367,18 @@
               title: "৯.৬ - শবীট বা স্বরকম্প",
               url: "https://medicalprostuti.github.io/p48/",
             },
-
             {
               title: "৯.৭ - স্বরগ্রাম বা হারমোনিকস",
               url: "https://medicalprostuti.github.io/p49/",
             },
           ],
         },
-
         {
           id: "ch10",
-          title: "অধ্যায়-১০: আদর্শ গ্যাস",
+          title: "অধ্যায়-১০: আদর্শ গ্যাস",
           topics: [
             {
-              title: "১০.১ - আদর্শ গ্যাস ও গ্যাসীয় সূত্র সমূহ",
+              title: "১০.১ - আদর্শ গ্যাস ও গ্যাসীয় সূত্র সমূহ",
               url: "https://medicalprostuti.github.io/p50/",
             },
             {
@@ -400,7 +386,7 @@
               url: "https://medicalprostuti.github.io/p51/",
             },
             {
-              title: "১০.৩ - জলীয় বাষ্প ও বায়ু চাপ",
+              title: "১০.৩ - জলীয় বাষ্প ও বায়ু চাপ",
               url: "https://medicalprostuti.github.io/p52/",
             },
             {
@@ -409,48 +395,39 @@
             },
           ],
         },
-
-        // Add more chapters as needed
       ];
 
       document.addEventListener("DOMContentLoaded", function () {
         const menuContainer = document.getElementById("subject-menu");
 
-        // --- 1. Function to Generate the Menu ---
         function generateMenu() {
-          // Loop through each chapter in the data object
           chaptersData.forEach((chapter) => {
-            // Create the main container for the dropdown
             const dropdownDiv = document.createElement("div");
             dropdownDiv.className = "dropdown";
 
-            // Create the button for the chapter
             const button = document.createElement("button");
             button.className = "dropdown-btn";
             button.textContent = chapter.title;
+            button.setAttribute("aria-expanded", "false");
 
-            // Create the container for the topics
             const contentDiv = document.createElement("div");
             contentDiv.className = "dropdown-content";
+            contentDiv.setAttribute("role", "menu");
 
-            // Loop through the topics for the current chapter
             chapter.topics.forEach((topic) => {
               const link = document.createElement("a");
               link.textContent = topic.title;
               link.href = topic.url;
+              link.setAttribute("role", "menuitem");
               contentDiv.appendChild(link);
             });
 
-            // Assemble the parts
             dropdownDiv.appendChild(button);
             dropdownDiv.appendChild(contentDiv);
-
-            // Add the completed dropdown to the main container
             menuContainer.appendChild(dropdownDiv);
           });
         }
 
-        // --- 2. Function to Add Event Listeners ---
         function attachEventListeners() {
           const allDropdownBtns =
             menuContainer.querySelectorAll(".dropdown-btn");
@@ -460,36 +437,33 @@
               const currentContent = this.nextElementSibling;
               const isAlreadyOpen = this.classList.contains("active");
 
-              // First, close all other dropdowns
               allDropdownBtns.forEach((otherBtn) => {
                 if (otherBtn !== this) {
-                  // Don't close the one we are interacting with yet
                   otherBtn.classList.remove("active");
                   otherBtn.nextElementSibling.classList.remove("show");
+                  otherBtn.setAttribute("aria-expanded", "false");
                 }
               });
 
-              // Toggle the clicked dropdown
               this.classList.toggle("active");
               currentContent.classList.toggle("show");
+              this.setAttribute("aria-expanded", !isAlreadyOpen);
 
               event.stopPropagation();
             });
           });
 
-          // Optional: Close dropdowns if clicking outside
           window.addEventListener("click", function (event) {
-            // Check if the click was outside of any dropdown button
             if (!event.target.matches(".dropdown-btn")) {
               allDropdownBtns.forEach((btn) => {
                 btn.classList.remove("active");
                 btn.nextElementSibling.classList.remove("show");
+                btn.setAttribute("aria-expanded", "false");
               });
             }
           });
         }
 
-        // --- 3. Initialize the Menu ---
         generateMenu();
         attachEventListeners();
       });
